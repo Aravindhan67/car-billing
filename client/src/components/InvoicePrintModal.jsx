@@ -55,7 +55,7 @@ export function InvoicePrintModal({ invoice, settings, onClose }) {
               </div>
               <div>
                 <h2 className="text-xl font-extrabold tracking-tight text-slate-900">
-                  {shop.shopName || 'CAR CARE Studio'}
+                  {shop.shopName || 'CAR DECORS'}
                 </h2>
                 <p className="text-xs font-medium text-teal-700 mt-0.5">
                   {shop.tagline || 'Complete Car Wash, Detailing & Multi-Brand Service Center'}
@@ -227,11 +227,11 @@ export function InvoicePrintModal({ invoice, settings, onClose }) {
 
           {/* Footer */}
           <div className="pt-5 print:pt-4 border-t border-dashed border-slate-200 flex flex-col sm:flex-row print:flex-row justify-between items-start sm:items-end print:items-end gap-4 text-xs text-slate-500">
-            <p>{shop.footerNote || 'Thank you for choosing CAR CARE Studio! Drive safe.'}</p>
+            <p>{shop.footerNote || 'Thank you for choosing CAR DECORS! Drive safe.'}</p>
             <div className="sm:text-right print:text-right">
               <div className="h-8" />
               <div className="border-t border-slate-300 pt-1 font-semibold text-slate-700">
-                Authorized Signatory — {shop.shopName || 'CAR CARE Studio'}
+                Authorized Signatory — {shop.shopName || 'CAR DECORS'}
               </div>
             </div>
           </div>

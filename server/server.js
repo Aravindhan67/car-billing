@@ -76,7 +76,7 @@ async function start() {
   await connectDB();
   await ensureSeeded();
   app.listen(PORT, () => {
-    console.log(`[API] CAR CARE Studio Billing server running at http://localhost:${PORT}`);
+    console.log(`[API] CAR DECORS Billing server running at http://localhost:${PORT}`);
   });
 }
 

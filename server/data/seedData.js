@@ -1,15 +1,15 @@
 export const defaultSettings = {
-  shopName: 'CAR CARE Studio',
-  tagline: 'Complete Car Wash, Detailing & Multi-Brand Service Center',
+  shopName: 'CAR DECORS',
+  tagline: 'Complete Car Decors, Detailing & Multi-Brand Accessories',
   address: 'Main Road, City Center, Tamil Nadu - 600001',
   phone: '+91 98765 43210',
-  email: 'care@carcarestudio.in',
+  email: 'care@cardecors.in',
   gstin: '33AABCC1234D1Z5',
-  upiId: 'carcarestudio@okaxis',
-  invoicePrefix: 'CCS',
+  upiId: 'cardecors@okaxis',
+  invoicePrefix: 'CD',
   defaultGstEnabled: true,
   defaultGstRate: 18,
-  footerNote: 'Thank you for choosing CAR CARE Studio! Drive safe.',
+  footerNote: 'Thank you for choosing CAR DECORS! Drive safe.',
 };
 
 export const defaultServices = [
