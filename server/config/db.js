@@ -3,7 +3,7 @@ import mongoose from 'mongoose';
 let dbConnected = false;
 
 export async function connectDB() {
-  const uri = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/car_care_vandavasi';
+  const uri = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/car_care_studio';
   try {
     await mongoose.connect(uri, {
       serverSelectionTimeoutMS: 8000,

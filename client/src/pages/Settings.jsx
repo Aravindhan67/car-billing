@@ -30,7 +30,7 @@ export function Settings({ settings, onSaved, notify }) {
       className="max-w-2xl rounded-2xl bg-white border border-slate-200/90 p-6 shadow-2xs space-y-5"
     >
       <div>
-        <h2 className="font-bold text-slate-900 text-lg">CAR CARE Vandavasi — Shop Profile</h2>
+        <h2 className="font-bold text-slate-900 text-lg">CAR CARE Studio — Shop Profile</h2>
         <p className="text-xs text-slate-500 mt-0.5">
           These details appear on every printed and PDF invoice.
         </p>

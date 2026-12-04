@@ -72,7 +72,7 @@ export function Dashboard({ onNavigate, onViewInvoice }) {
       {/* Welcome Banner */}
       <div className="rounded-2xl bg-gradient-to-r from-teal-700 to-teal-800 text-white p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold tracking-tight">Welcome to CAR CARE Vandavasi</h2>
+          <h2 className="text-xl font-bold tracking-tight">Welcome to CAR CARE Studio</h2>
           <p className="text-sm text-teal-100 mt-1">
             Create GST or service bills in seconds, track vehicle history, and print clean invoices.
           </p>

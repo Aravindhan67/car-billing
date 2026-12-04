@@ -1,15 +1,15 @@
 export const defaultSettings = {
-  shopName: 'CAR CARE Vandavasi',
+  shopName: 'CAR CARE Studio',
   tagline: 'Complete Car Wash, Detailing & Multi-Brand Service Center',
-  address: 'Chennai Main Road, Vandavasi, Tiruvannamalai Dt, Tamil Nadu - 604408',
+  address: 'Main Road, City Center, Tamil Nadu - 600001',
   phone: '+91 98765 43210',
-  email: 'care@carcarevandavasi.in',
+  email: 'care@carcarestudio.in',
   gstin: '33AABCC1234D1Z5',
-  upiId: 'carcarevandavasi@okaxis',
-  invoicePrefix: 'CCV',
+  upiId: 'carcarestudio@okaxis',
+  invoicePrefix: 'CCS',
   defaultGstEnabled: true,
   defaultGstRate: 18,
-  footerNote: 'Thank you for choosing CAR CARE Vandavasi! Drive safe.',
+  footerNote: 'Thank you for choosing CAR CARE Studio! Drive safe.',
 };
 
 export const defaultServices = [
@@ -34,7 +34,7 @@ export const defaultCustomers = [
     name: 'Karthikeyan S',
     phone: '9842156789',
     email: 'karthik.vds@gmail.com',
-    address: 'Bazaar Street, Vandavasi',
+    address: 'Bazaar Street, City Center',
     vehicles: [
       { vehicleNumber: 'TN 25 AB 4589', make: 'Maruti Suzuki', model: 'Swift VXI', fuelType: 'Petrol', color: 'White' },
     ],
@@ -44,7 +44,7 @@ export const defaultCustomers = [
     name: 'Meenakshi Sundaram',
     phone: '9443289012',
     email: '',
-    address: 'Gandhi Road, Vandavasi',
+    address: 'Gandhi Road, City Center',
     vehicles: [
       { vehicleNumber: 'TN 25 CD 9021', make: 'Hyundai', model: 'Creta SX', fuelType: 'Diesel', color: 'Black' },
     ],
@@ -54,7 +54,7 @@ export const defaultCustomers = [
     name: 'Arjun Prakash',
     phone: '9789012345',
     email: 'arjun.p@yahoo.in',
-    address: 'Cheyyar Road, Vandavasi',
+    address: 'Main Road, City Center',
     vehicles: [
       { vehicleNumber: 'TN 09 BX 7744', make: 'Tata', model: 'Nexon XZ+', fuelType: 'Petrol', color: 'Blue' },
     ],

@@ -54,7 +54,7 @@ export function Layout({ activeTab, onNavigate, shopName, dbMode, children }) {
             </div>
             <div className="leading-tight">
               <div className="font-bold text-sm tracking-tight text-slate-900">
-                {shopName || 'CAR CARE Vandavasi'}
+                {shopName || 'CAR CARE Studio'}
               </div>
               <div className="text-[11px] font-medium text-teal-700">Billing &amp; Workshop</div>
             </div>
@@ -133,13 +133,13 @@ export function Layout({ activeTab, onNavigate, shopName, dbMode, children }) {
               <Menu className="h-5 w-5" />
             </button>
             <h1 className="text-base sm:text-lg font-bold text-slate-900">
-              {NAV_ITEMS.find((n) => n.id === activeTab)?.label || 'CAR CARE Vandavasi'}
+              {NAV_ITEMS.find((n) => n.id === activeTab)?.label || 'CAR CARE Studio'}
             </h1>
           </div>
 
           <div className="flex items-center gap-3">
             <span className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 bg-slate-100 px-3 py-1.5 rounded-full">
-              Vandavasi, TN
+              Multi-Brand Workshop
             </span>
           </div>
         </header>

@@ -6,7 +6,7 @@ const router = Router();
 router.get('/', (_req, res) => {
   res.json({
     ok: true,
-    service: 'CAR CARE Vandavasi Billing API',
+    service: 'CAR CARE Studio Billing API',
     database: isMongoConnected() ? 'mongodb' : 'local-json-fallback',
     timestamp: new Date().toISOString(),
   });

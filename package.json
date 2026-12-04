@@ -1,8 +1,8 @@
 {
-  "name": "car-care-vandavasi-billing",
+  "name": "car-care-studio-billing",
   "version": "1.0.0",
   "private": true,
-  "description": "MERN Stack Billing & Workshop Management Software for CAR CARE Vandavasi",
+  "description": "MERN Stack Billing & Workshop Management Software for CAR CARE Studio",
   "scripts": {
     "install:all": "npm install && npm --prefix server install && npm --prefix client install",
     "dev:server": "npm --prefix server run dev",

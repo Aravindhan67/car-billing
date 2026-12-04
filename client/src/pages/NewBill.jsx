@@ -382,7 +382,7 @@ export function NewBill({ settings, prefillCustomer, onClearPrefill, onBillCreat
                 type="text"
                 value={customerAddress}
                 onChange={(e) => setCustomerAddress(e.target.value)}
-                placeholder="Vandavasi"
+                placeholder="City / Area"
                 className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:border-teal-600 focus:outline-none"
               />
             </div>
