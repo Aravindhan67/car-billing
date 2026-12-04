@@ -1,4 +1,9 @@
-const rawApiUrl = (import.meta.env.VITE_API_URL || '').trim().replace(/\/+$/, '');
+const rawApiUrl = (
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? 'https://car-billing-backend.onrender.com/api' : '')
+)
+  .trim()
+  .replace(/\/+$/, '');
 const BASE = rawApiUrl
   ? rawApiUrl.endsWith('/api')
     ? rawApiUrl
